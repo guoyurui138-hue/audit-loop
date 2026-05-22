@@ -60,7 +60,7 @@ All three platforms implement the open agent skills standard (frontmatter + mark
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/audit-loop.git
+git clone https://github.com/guoyurui138-hue/audit-loop.git
 cd audit-loop
 
 # Claude Code
